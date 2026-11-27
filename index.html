@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PrintForge | Premium 3D Printed Products</title>
+    <meta name="description"
+        content="Discover premium custom 3D printed products — phone cases, action figures, keychains, and more. Handcrafted with precision, delivered with love." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- =========== NAVBAR =========== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">⬡</span>
+                <span class="logo-text">Print<strong>Forge</strong></span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#products" class="nav-link">Products</a></li>
+                <li><a href="#categories" class="nav-link">Categories</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn-icon" id="searchBtn" aria-label="Search">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8" />
+                        <path d="m21 21-4.35-4.35" />
+                    </svg>
+                </button>
+                <button class="btn-icon cart-btn" id="cartBtn" aria-label="Cart">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+                        <line x1="3" y1="6" x2="21" y2="6" />
+                        <path d="M16 10a4 4 0 0 1-8 0" />
+                    </svg>
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- =========== HERO =========== -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+            <div class="orb orb-3"></div>
+            <div class="grid-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">✦ Next-Gen 3D Printing</div>
+            <h1 class="hero-title">
+                Where <span class="gradient-text">Imagination</span><br />Becomes Reality
+            </h1>
+            <p class="hero-subtitle">
+                Premium custom 3D printed products crafted with precision. From sleek phone cases to stunning action
+                figures — your vision, perfectly printed.
+            </p>
+            <div class="hero-actions">
+                <a href="#products" class="btn-primary">
+                    <span>Explore Products</span>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2.5">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+                <a href="#about" class="btn-ghost">Watch Demo</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-num">2.4K+</span>
+                    <span class="stat-label">Products Sold</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-num">98%</span>
+                    <span class="stat-label">Satisfaction</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-num">150+</span>
+                    <span class="stat-label">Designs</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="hero-card-3d">
+                <div class="floating-card card-1">
+                    <div class="card-emoji">📱</div>
+                    <span>Phone Cases</span>
+                </div>
+                <div class="floating-card card-2">
+                    <div class="card-emoji">🎮</div>
+                    <span>Action Figures</span>
+                </div>
+                <div class="floating-card card-3">
+                    <div class="card-emoji">🔑</div>
+                    <span>Keychains</span>
+                </div>
+                <div class="hero-sphere">
+                    <div class="sphere-inner">
+                        <span>⬡</span>
+                    </div>
+                    <div class="sphere-ring ring-1"></div>
+                    <div class="sphere-ring ring-2"></div>
+                    <div class="sphere-ring ring-3"></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-dot"></div>
+        </div>
+    </section>
+
+    <!-- =========== CATEGORIES =========== -->
+    <section class="categories-section" id="categories">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">Our Collections</div>
+                <h2 class="section-title">Browse by <span class="gradient-text">Category</span></h2>
+                <p class="section-subtitle">Explore our wide range of precision-printed products</p>
+            </div>
+            <div class="categories-grid">
+                <div class="category-card" data-category="phone-cases" onclick="filterProducts('phone-cases')">
+                    <div class="cat-icon">📱</div>
+                    <h3>Phone Cases</h3>
+                    <p>Custom-fit protective shells</p>
+                    <span class="cat-count">24 products</span>
+                </div>
+                <div class="category-card" data-category="action-figures" onclick="filterProducts('action-figures')">
+                    <div class="cat-icon">🤺</div>
+                    <h3>Action Figures</h3>
+                    <p>Detailed collectible models</p>
+                    <span class="cat-count">18 products</span>
+                </div>
+                <div class="category-card" data-category="keychains" onclick="filterProducts('keychains')">
+                    <div class="cat-icon">🔑</div>
+                    <h3>Keychains</h3>
+                    <p>Personalized accessories</p>
+                    <span class="cat-count">32 products</span>
+                </div>
+                <div class="category-card" data-category="home-decor" onclick="filterProducts('home-decor')">
+                    <div class="cat-icon">🏠</div>
+                    <h3>Home Decor</h3>
+                    <p>Unique decorative pieces</p>
+                    <span class="cat-count">15 products</span>
+                </div>
+                <div class="category-card" data-category="desk-accessories"
+                    onclick="filterProducts('desk-accessories')">
+                    <div class="cat-icon">🖥️</div>
+                    <h3>Desk Accessories</h3>
+                    <p>Organizers & cable holders</p>
+                    <span class="cat-count">20 products</span>
+                </div>
+                <div class="category-card" data-category="jewelry" onclick="filterProducts('jewelry')">
+                    <div class="cat-icon">💎</div>
+                    <h3>Jewelry</h3>
+                    <p>Printed rings, pendants & more</p>
+                    <span class="cat-count">12 products</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========== PRODUCTS =========== -->
+    <section class="products-section" id="products">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">Our Store</div>
+                <h2 class="section-title">Featured <span class="gradient-text">Products</span></h2>
+                <p class="section-subtitle">Handpicked bestsellers — precision-crafted, competitively priced</p>
+            </div>
+
+            <!-- Filter Bar -->
+            <div class="filter-bar">
+                <button class="filter-btn active" onclick="filterProducts('all')" id="filter-all">All</button>
+                <button class="filter-btn" onclick="filterProducts('phone-cases')" id="filter-phone-cases">Phone
+                    Cases</button>
+                <button class="filter-btn" onclick="filterProducts('action-figures')" id="filter-action-figures">Action
+                    Figures</button>
+                <button class="filter-btn" onclick="filterProducts('keychains')"
+                    id="filter-keychains">Keychains</button>
+                <button class="filter-btn" onclick="filterProducts('home-decor')" id="filter-home-decor">Home
+                    Decor</button>
+                <button class="filter-btn" onclick="filterProducts('desk-accessories')"
+                    id="filter-desk-accessories">Desk Accessories</button>
+                <button class="filter-btn" onclick="filterProducts('jewelry')" id="filter-jewelry">Jewelry</button>
+            </div>
+
+            <div class="products-grid" id="productsGrid">
+                <!-- Products injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- =========== FEATURES =========== -->
+    <section class="features-section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">Why Choose Us</div>
+                <h2 class="section-title">The <span class="gradient-text">PrintForge</span> Difference</h2>
+                <p class="section-subtitle">Premium quality, unbeatable precision — every single time</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Precision Printing</h3>
+                    <p>Our cutting-edge FDM and resin printers deliver layer resolutions down to 0.05mm for stunning
+                        detail.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Fast Delivery</h3>
+                    <p>Standard orders ship within 3-5 business days. Express options available for urgent needs.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎨</div>
+                    <h3>Custom Designs</h3>
+                    <p>Send us your design or choose from 150+ templates. We'll bring your creative vision to life.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">♻️</div>
+                    <h3>Eco Materials</h3>
+                    <p>We use PLA+ and PETG filaments — biodegradable, food-safe, and planet-friendly.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🛡️</div>
+                    <h3>Quality Guarantee</h3>
+                    <p>Not satisfied? We'll reprint or refund — no questions asked. Your happiness is our priority.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💬</div>
+                    <h3>24/7 Support</h3>
+                    <p>Our team is always here to help with customization, tracking, and any questions you have.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- =========== NEWSLETTER =========== -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-card">
+                <div class="nl-bg">
+                    <div class="nl-orb nl-orb-1"></div>
+                    <div class="nl-orb nl-orb-2"></div>
+                </div>
+                <div class="nl-content">
+                    <div class="section-badge">Stay Updated</div>
+                    <h2>Get <span class="gradient-text">Exclusive Deals</span> & New Arrivals</h2>
+                    <p>Join 1,200+ subscribers. No spam, unsubscribe anytime.</p>
+                    <form class="nl-form" id="nlForm" onsubmit="handleNewsletter(event)">
+                        <input type="email" placeholder="Enter your email address" id="nlEmail" required />
+                        <button type="submit" class="btn-primary">Subscribe</button>
+                    </form>
+                    <p class="nl-success" id="nlSuccess">🎉 You're subscribed! Welcome to the forge.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========== CONTACT =========== -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">Get In Touch</div>
+                <h2 class="section-title">Let's <span class="gradient-text">Build</span> Something Together</h2>
+                <p class="section-subtitle">Custom orders, bulk requests, or just a hello — we're here for it.</p>
+            </div>
+            <div class="contact-layout">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div>
+                            <strong>Email</strong>
+                            <span>hello@printforge.in</span>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <strong>Phone</strong>
+                            <span>+91 98765 43210</span>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <strong>Location</strong>
+                            <span>Uttarakhand, India</span>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🕐</div>
+                        <div>
+                            <strong>Working Hours</strong>
+                            <span>Mon–Sat, 9am–8pm IST</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm" onsubmit="handleContact(event)">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="cName">Your Name</label>
+                            <input type="text" id="cName" placeholder="Riya Sharma" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="cEmail">Email Address</label>
+                            <input type="email" id="cEmail" placeholder="riya@example.com" required />
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="cSubject">Subject</label>
+                        <input type="text" id="cSubject" placeholder="Custom order inquiry..." required />
+                    </div>
+                    <div class="form-group">
+                        <label for="cMessage">Message</label>
+                        <textarea id="cMessage" rows="5" placeholder="Tell us about your project..."
+                            required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary full-width">
+                        <span>Send Message</span>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="m22 2-7 20-4-9-9-4Z" />
+                            <path d="M22 2 11 13" />
+                        </svg>
+                    </button>
+                    <p class="form-success" id="formSuccess">✅ Message sent! We'll get back to you within 24 hours.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========== FOOTER =========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="nav-logo">
+                        <span class="logo-icon">⬡</span>
+                        <span class="logo-text">Print<strong>Forge</strong></span>
+                    </a>
+                    <p>Precision-crafted 3D printed products for the modern world. From prototypes to passion projects.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z" />
+                                <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Products</h4>
+                    <ul>
+                        <li><a href="#">Phone Cases</a></li>
+                        <li><a href="#">Action Figures</a></li>
+                        <li><a href="#">Keychains</a></li>
+                        <li><a href="#">Home Decor</a></li>
+                        <li><a href="#">Desk Accessories</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Shipping Policy</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Track Order</a></li>
+                        <li><a href="#">Custom Orders</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 PrintForge. Made with ❤️ in India. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =========== CART SIDEBAR =========== -->
+    <div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+    <aside class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>🛒 Your Cart</h3>
+            <button class="close-btn" onclick="toggleCart()" aria-label="Close cart">✕</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="cart-empty" id="cartEmpty">
+                <div class="empty-icon">🛒</div>
+                <p>Your cart is empty</p>
+                <a href="#products" onclick="toggleCart()" class="btn-primary">Start Shopping</a>
+            </div>
+        </div>
+        <div class="cart-footer" id="cartFooter" style="display:none;">
+            <div class="cart-total">
+                <span>Total</span>
+                <span class="total-price" id="cartTotal">₹0</span>
+            </div>
+            <button class="btn-primary full-width" onclick="checkout()">Proceed to Checkout</button>
+            <button class="btn-ghost full-width mt-sm" onclick="toggleCart()">Continue Shopping</button>
+        </div>
+    </aside>
+
+    <!-- =========== PRODUCT MODAL =========== -->
+    <div class="modal-overlay" id="modalOverlay" onclick="closeModal()"></div>
+    <div class="product-modal" id="productModal">
+        <button class="modal-close" onclick="closeModal()" aria-label="Close">✕</button>
+        <div class="modal-content" id="modalContent"></div>
+    </div>
+
+    <!-- =========== TOAST =========== -->
+    <div class="toast" id="toast"></div>
+
+    <!-- =========== SEARCH OVERLAY =========== -->
+    <div class="search-overlay" id="searchOverlay">
+        <div class="search-box">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8" />
+                <path d="m21 21-4.35-4.35" />
+            </svg>
+            <input type="text" id="searchInput" placeholder="Search products..." oninput="searchProducts(this.value)" />
+            <button onclick="closeSearch()" aria-label="Close search">✕</button>
+        </div>
+        <div class="search-results" id="searchResults"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
